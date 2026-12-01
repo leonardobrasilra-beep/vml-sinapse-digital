@@ -1,0 +1,21 @@
+PASTA DOS VÍDEOS .mp4 (opcional)
+
+O site já mostra os 6 vídeos explicativos como animação feita em código.
+Se você colocar aqui um .mp4 com um dos nomes abaixo E escrever o nome dele
+dentro do arquivo manifest.json, o player passa a usar o .mp4 no lugar da animação.
+
+Nomes esperados:
+  produto-01-atendimento-whatsapp.mp4
+  produto-02-painel-recebimentos.mp4
+  produto-03-catalogo-planilha.mp4
+  produto-04-site-ads-redes.mp4
+  produto-05-tag-nfc-google.mp4
+  produto-06-audio-com-ia.mp4
+
+Exemplo do manifest.json com dois vídeos prontos:
+  { "files": ["produto-01-atendimento-whatsapp.mp4", "produto-05-tag-nfc-google.mp4"] }
+
+Os .mp4 podem ser gerados pelo projeto "remotion-videos" (veja o README dele),
+que atualiza o manifest.json sozinho.
+
+Atenção: .mp4 pesam. Um vídeo de 20 segundos costuma ficar entre 1 e 5 MB.
