@@ -8,7 +8,7 @@
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
-  var WA = '5511981310151';
+  var WA = '5511965123951';
   var wa = function (t) { return 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t); };
   var RM = window.matchMedia && matchMedia('(prefers-reduced-motion:reduce)').matches;
   var HOVER = window.matchMedia && matchMedia('(hover:hover)').matches;
